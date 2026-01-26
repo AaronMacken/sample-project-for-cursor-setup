@@ -1,7 +1,9 @@
+import { Counter } from './counter.tsx';
+
 export const Application = () => {
   return (
-    <div>
-      <h1>Application</h1>
+    <div className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
+      <Counter />
     </div>
   );
 };
