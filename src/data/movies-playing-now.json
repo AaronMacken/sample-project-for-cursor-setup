@@ -1,0 +1,99 @@
+{
+  "source": "https://www.rottentomatoes.com/",
+  "scrapedAt": "2026-01-31",
+  "section": "New movies opening this week and playing now",
+  "movies": [
+    {
+      "title": "Send Help",
+      "rottenTomatoesScore": 92,
+      "theme": "Survival thriller — Sam Raimi gonzo horror; cast in a desperate survival scenario"
+    },
+    {
+      "title": "The Moment",
+      "rottenTomatoesScore": 55,
+      "theme": "Mockumentary — Charli XCX music mockumentary from Sundance"
+    },
+    {
+      "title": "WWE Royal Rumble 2026",
+      "rottenTomatoesScore": null,
+      "theme": "Sports/Wrestling — WWE pay-per-view event"
+    },
+    {
+      "title": "28 Years Later: The Bone Temple",
+      "rottenTomatoesScore": 92,
+      "theme": "Horror/Zombie — Sequel in the 28 Days Later franchise"
+    },
+    { "title": "Shelter", "rottenTomatoesScore": 75, "theme": "Drama" },
+    {
+      "title": "Moses the Black",
+      "rottenTomatoesScore": null,
+      "theme": "Historical/Religious — Story of St. Moses the Black"
+    },
+    {
+      "title": "Iron Lung",
+      "rottenTomatoesScore": null,
+      "theme": "Horror/Sci-fi — Adaptation of the survival horror game"
+    },
+    {
+      "title": "Mercy",
+      "rottenTomatoesScore": 24,
+      "theme": "Sci-fi/Thriller — AI-themed film with Chris Pratt and Rebecca Ferguson"
+    },
+    {
+      "title": "No Other Choice",
+      "rottenTomatoesScore": 97,
+      "theme": "Drama — Critical acclaim; intense character-driven story"
+    },
+    {
+      "title": "Return to Silent Hill",
+      "rottenTomatoesScore": 18,
+      "theme": "Horror — Revival of the Silent Hill franchise"
+    },
+    {
+      "title": "H Is for Hawk",
+      "rottenTomatoesScore": 78,
+      "theme": "Nature/Literary drama — Adaptation of Helen Macdonald's memoir about grief and falconry"
+    },
+    {
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "rottenTomatoesScore": 91,
+      "theme": "Fantasy epic — Tolkien adaptation; quest to destroy the One Ring"
+    },
+    {
+      "title": "Primate",
+      "rottenTomatoesScore": 79,
+      "theme": "Nature documentary — Focus on primates"
+    },
+    { "title": "Clika", "rottenTomatoesScore": 78, "theme": "Drama" },
+    {
+      "title": "In Cold Light",
+      "rottenTomatoesScore": 43,
+      "theme": "Thriller/Drama"
+    },
+    {
+      "title": "A Private Life",
+      "rottenTomatoesScore": 80,
+      "theme": "Drama — Intimate character study"
+    },
+    {
+      "title": "Dead Man's Wire",
+      "rottenTomatoesScore": 91,
+      "theme": "Thriller"
+    },
+    {
+      "title": "Greenland 2: Migration",
+      "rottenTomatoesScore": 51,
+      "theme": "Disaster/Survival — Sequel; family survival amid catastrophe"
+    },
+    {
+      "title": "Signing Tony Raymond",
+      "rottenTomatoesScore": 82,
+      "theme": "Drama/Biopic"
+    },
+    {
+      "title": "The Secret Agent",
+      "rottenTomatoesScore": 98,
+      "theme": "Spy thriller — Joseph Conrad adaptation; espionage and betrayal"
+    }
+  ]
+}
